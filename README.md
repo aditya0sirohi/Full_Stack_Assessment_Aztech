@@ -237,28 +237,18 @@ npm run build
 # Output in dist/ folder - deploy to static hosting
 ```
 
-## 📞 Support & Contributing
+#**DEMO**
+**BACKEND:-**
+<img width="1920" height="1020" alt="Screenshot 2026-06-07 122211" src="https://github.com/user-attachments/assets/d23c932e-5e62-4983-8001-d53547d2b6f2" />
+<img width="1920" height="1020" alt="Screenshot 2026-06-07 122220" src="https://github.com/user-attachments/assets/e3c6d191-073d-44b4-9cde-301c394027ca" />
+<img width="1920" height="1020" alt="Screenshot 2026-06-07 122234" src="https://github.com/user-attachments/assets/b4c1addd-cd50-4d06-b4cd-03d3e589701a" />
 
-For issues, feature requests, or contributions:
-1. Check existing documentation
-2. Review troubleshooting section
-3. Create detailed issue reports
+**DATABASE:-**
+<img width="1920" height="1020" alt="Screenshot 2026-06-07 145958" src="https://github.com/user-attachments/assets/df8f8faf-7d3f-4d7b-a974-0a5106dfb9ef" />
 
-## 📄 License
+**FRONTEND:-**
+<img width="1920" height="1020" alt="Screenshot 2026-06-07 143443" src="https://github.com/user-attachments/assets/ad037c27-a238-434c-8672-e3d38998899d" />
+<img width="1920" height="1020" alt="Screenshot 2026-06-07 143446" src="https://github.com/user-attachments/assets/10e9e907-e1d0-4f62-865c-478a7aaa375d" />
 
-This project is part of the Toll Plaza Monitoring System.
-
-## ✨ Future Enhancements
-
-- [ ] Real-time WebSocket updates
-- [ ] Advanced analytics and reporting
-- [ ] Multi-language support
-- [ ] Payment gateway integration
-- [ ] User authentication
-- [ ] Vehicle owner database integration
-- [ ] SMS/Email notifications
-- [ ] Data export (CSV, PDF)
-
----
 
 **Happy Toll Monitoring! 🚗**
